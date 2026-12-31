@@ -57,7 +57,6 @@ La partida se guarda en `%APPDATA%/Vascolet2-Rebuild`. La partida del juego orig
   compararon lado a lado con el original y coinciden a simple vista.
 - Los 239 estados y las 58 tablas de comportamiento de los personajes son iguales a los datos del
   original.
-- Falta comparar con el original los jefes, el final del mundo 1 y los mundos 2 a 5.
 
 ## Diferencias conocidas
 
