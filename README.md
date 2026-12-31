@@ -1,6 +1,6 @@
 # Vascolet2Decomp
 
-Descompilación *no idéntica* (non-matching) de **Vascolet 2: La Fórmula Secreta** (Batoví, 2011),
+Descompilación de **Vascolet 2: La Fórmula Secreta** (Batoví, 2011),
 reescrita como código C++ legible. Al compilarla se obtiene un programa de Windows que se juega
 como el original, aunque no es igual byte por byte.
 
