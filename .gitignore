@@ -1,0 +1,18 @@
+# Compiler output
+/build/
+
+# Never commit files of the original game
+/assets/
+*.exe
+*.dll
+*.png
+*.jpg
+*.ogg
+*.wav
+*.tmx
+*.tsx
+*.fnt
+*.sav
+
+# Screenshots of the README
+!/docs/capturas/*.png
